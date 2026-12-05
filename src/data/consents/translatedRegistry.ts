@@ -225,7 +225,7 @@ import mr_triple_arthrodesis from "./mr/Triple arthrodesis.json";
 
 /**
  * Static registry of pre-translated consent JSON files.
- * Populated for hi, gu, pa, ta, ml, kn and mr; extensible for additional languages.
+ * Populated for hi, gu, pa, ta, ml, kn, mr and bn; extensible for additional languages.
  */
 export const TRANSLATED_CONSENTS: Partial<
   Record<Exclude<ConsentLanguage, "en">, Record<string, ConsentRawFile>>
